@@ -1,0 +1,26 @@
+{
+  "//": "Empty fields use the default, see README.md. To choose the cover, name a photo cover.jpg.",
+  "title": "",
+  "subtitle": "",
+  "date": "",
+  "order": null,
+  "color": "",
+  "photos": {
+    "XT5X2404.JPG": {
+      "alt": "",
+      "caption": ""
+    },
+    "XT5X2405.JPG": {
+      "alt": "",
+      "caption": ""
+    },
+    "XT5X2413.JPG": {
+      "alt": "",
+      "caption": ""
+    },
+    "XT5X2415.JPG": {
+      "alt": "",
+      "caption": ""
+    }
+  }
+}
