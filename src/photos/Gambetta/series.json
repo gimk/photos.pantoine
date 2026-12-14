@@ -1,0 +1,58 @@
+{
+  "//": "Empty fields use the default, see README.md. To choose the cover, name a photo cover.jpg.",
+  "title": "",
+  "subtitle": "",
+  "date": "",
+  "order": null,
+  "color": "",
+  "photos": {
+    "XT5X2474.jpg": {
+      "alt": "",
+      "caption": ""
+    },
+    "XT5X2478.jpg": {
+      "alt": "",
+      "caption": ""
+    },
+    "XT5X2489.jpg": {
+      "alt": "",
+      "caption": ""
+    },
+    "XT5X2495.jpg": {
+      "alt": "",
+      "caption": ""
+    },
+    "XT5X2505.jpg": {
+      "alt": "",
+      "caption": ""
+    },
+    "XT5X2509.jpg": {
+      "alt": "",
+      "caption": ""
+    },
+    "XT5X2522.jpg": {
+      "alt": "",
+      "caption": ""
+    },
+    "XT5X2535.jpg": {
+      "alt": "",
+      "caption": ""
+    },
+    "XT5X2551.jpg": {
+      "alt": "",
+      "caption": ""
+    },
+    "XT5X2565.jpg": {
+      "alt": "",
+      "caption": ""
+    },
+    "XT5X2603.jpg": {
+      "alt": "",
+      "caption": ""
+    },
+    "XT5X2682.jpg": {
+      "alt": "",
+      "caption": ""
+    }
+  }
+}
